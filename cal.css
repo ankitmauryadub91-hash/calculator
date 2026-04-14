@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("https://i0.wp.com/picjumbo.com/wp-content/uploads/green-natural-background-with-wooden-surface-free-image.jpeg?w=2210&quality=70");
+}
+
+.calculator {
+    width: 400px;
+    height: 500px;
+    box-shadow: 0px 0px 20px 10px rgb(19, 62, 3);
+    border-radius: 50px;
+}
+
+.btn {
+    width: 80px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    background-color: rgb(19, 62, 3);
+    border: 2px solid rgb(19, 62, 3);
+}
+
+.allBtn {
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.row-2 {
+    margin-top: 5px;
+}
+
+.row-3 {
+    margin-top: 5px;
+}
+
+.row-4 {
+    margin-top: 5px;
+}
+
+.row-5 {
+    margin-top: 5px;
+}
+
+.btn-5 {
+    width: 245px;
+    color: white;
+    background-color: rgb(19, 62, 3);
+}
+
+.btnAC {
+    background-color: rgb(19, 62, 3);
+    color: white;
+}
+
+.input {
+    width: 100%;
+    height: 170px;
+    text-align: right;
+    font-size: 20px;
+    border-radius: 50px;
+    border: 3px solid rgb(19, 62, 3);
+    background-color: transparent;
+}
+
+.row-4 .btn {
+    font-weight: 900;
+}
+
+.btn-6 {
+    font-weight: 900;
+}
